@@ -1,0 +1,31 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 15px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: lighter;
+}
+
+.mycolor{
+    background-color: rgb(50, 50, 94) !important;
+    color: aliceblue !important;
+}
+
+input{
+    padding: 10px;
+    border: 1px solid rgb(223, 233, 244);
+    border-radius: 10px;
+    background-color: rgb(242, 249, 254);
+
+}
+
+.lightcolor{
+   background-color: rgb(242, 249, 254) !important;
+
+}
+
+.footer{
+    font-size: 12px;
+}
+
